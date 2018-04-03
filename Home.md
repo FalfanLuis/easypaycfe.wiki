@@ -1,0 +1,1 @@
+No espero nada de ustedes bastardos y aún así logran decepcionarme .|.
